@@ -229,9 +229,8 @@ img {
   display: grid;
   grid-template-columns: minmax(0, 1.4fr) minmax(320px, 0.9fr);
   gap: 1.5rem;
-  min-height: calc(100vh - 8rem);
-  align-items: center;
-  padding-top: 2rem;
+  align-items: start;
+  padding-top: 3rem;
 }
 
 .eyebrow {
@@ -721,3 +720,4 @@ img {
     transition-duration: 0.01ms !important;
   }
 }
+
